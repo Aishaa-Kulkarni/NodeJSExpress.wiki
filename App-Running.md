@@ -1,4 +1,4 @@
-#Steps performed in Webstorm IDE:
+# Steps performed in Webstorm IDE:
 
 1. Create an express project whose hierarchy is displayed as below:
 ![image](https://user-images.githubusercontent.com/59741294/158344415-18fee57b-de78-440e-8910-88c87b637c85.png)
