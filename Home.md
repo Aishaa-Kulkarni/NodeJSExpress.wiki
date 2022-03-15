@@ -1,5 +1,9 @@
 Welcome to the NodeJSExpress wiki!
 
+Localhost URL: http://localhost:3000/db
+
+Heroku URL: https://websystemsnodejsproject.herokuapp.com/db
+
 Steps:
 
 1. Create the express project on webstorm using express and nodejs(https://github.com/Aishaa-Kulkarni/NodeJSExpress/wiki/App-Running)
