@@ -65,6 +65,10 @@ I have used Heroku UI to deploy the code and below are the steps to be followed:
 7. App deployed on Heroku
 ![image](https://user-images.githubusercontent.com/59741294/158348818-5b4345a6-7b90-4759-b679-f855b5cfe826.png)
 
+Localhost URL: http://localhost:3000/db
+
+Heroku URL: https://websystemsnodejsproject.herokuapp.com/db
+
 
 
 
