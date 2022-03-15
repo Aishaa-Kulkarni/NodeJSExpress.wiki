@@ -13,5 +13,9 @@ Steps performed in the database console are as follows:
 5. Now, to add your data in db, we can use the insert document option inside the collections
 ![image](https://user-images.githubusercontent.com/59741294/158345897-d58706b4-3755-448b-9086-a49b143aca93.png)
 
+Localhost URL: http://localhost:3000/db
+
+Heroku URL: https://websystemsnodejsproject.herokuapp.com/db
+
 
 
